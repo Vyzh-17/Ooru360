@@ -1,0 +1,13 @@
+{
+  "name": "ooru360-functions",
+  "description": "Firebase Cloud Functions for Ooru360 (AI Explain This, Translation, RSS Ingestion, Notifications)",
+  "main": "index.js",
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0",
+    "firebase-functions": "^6.0.0"
+  },
+  "private": true
+}
